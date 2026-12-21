@@ -1,6 +1,6 @@
 # Hi, I'm Mo 👋
 
-**AI product builder · Business Analyst / Product Owner in card payments · Co-founder of CloudSale**
+**AI product builder · Business Analyst / Product Owner in card payments**
 
 I turn real-life problems into working AI products, from discovery to a shipped release, built with Claude.
 
